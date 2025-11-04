@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KB GLAMS &amp; NAILS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .font-display-script { font-family: 'Playfair Display', serif; }
+      .font-display-sans { font-family: 'Poppins', sans-serif; }
+    </style>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ee7c2b",
+              "background-light": "#fcfaf8",
+              "background-dark": "#221810",
+              "charcoal": "#333333",
+              "accent": "#FFD700"
+            },
+            fontFamily: {
+              "display": ['Poppins', 'sans-serif'],
+              "script": ['Playfair Display', 'serif']
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "1rem", "xl": "1.5rem"},
+            animation: {
+              'fade-in': 'fadeIn 1s ease-out',
+              'slide-up': 'slideUp 0.8s ease-out'
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' }
+              },
+              slideUp: {
+                '0%': { opacity: '0', transform: 'translateY(40px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' }
+              }
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-gradient-to-br from-[#FFDAB9] to-[#FFC3A0] text-charcoal">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-black/10 dark:border-white/10 shadow-sm">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">auto_awesome</span>
+<a class="font-script text-lg sm:text-xl font-bold text-charcoal dark:text-background-light" href="#">KB GLAMS &amp; NAILS</a>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#about">About</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#services">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#portfolio">Portfolio</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#testimonials">Testimonials</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#booking">Booking</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="hidden md:flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-accent text-charcoal text-sm font-bold tracking-wide shadow-md hover:shadow-lg transition-shadow" href="#booking">
+<span class="truncate">BOOK ON WHATSAPP</span>
+</a>
+<button class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors" id="mobile-menu-btn">
+<span class="material-symbols-outlined text-charcoal">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div class="md:hidden hidden bg-white/95 backdrop-blur-sm border-t border-gray-200" id="mobile-menu">
+<nav class="px-4 py-4 space-y-3">
+<a class="block py-3 px-4 text-base font-medium text-charcoal hover:text-primary hover:bg-gray-50 rounded-lg transition-colors" href="#about">About</a>
+<a class="block py-3 px-4 text-base font-medium text-charcoal hover:text-primary hover:bg-gray-50 rounded-lg transition-colors" href="#services">Services</a>
+<a class="block py-3 px-4 text-base font-medium text-charcoal hover:text-primary hover:bg-gray-50 rounded-lg transition-colors" href="#portfolio">Portfolio</a>
+<a class="block py-3 px-4 text-base font-medium text-charcoal hover:text-primary hover:bg-gray-50 rounded-lg transition-colors" href="#testimonials">Testimonials</a>
+<a class="block py-3 px-4 text-base font-medium text-charcoal hover:text-primary hover:bg-gray-50 rounded-lg transition-colors" href="#booking">Booking</a>
+<a class="block py-3 px-4 text-base font-medium text-charcoal hover:text-primary hover:bg-gray-50 rounded-lg transition-colors" href="#contact">Contact</a>
+<a class="block mt-4 py-3 px-6 bg-accent text-charcoal text-center font-bold rounded-full shadow-md" href="#booking">BOOK ON WHATSAPP</a>
+</nav>
+</div>
+</div>
+</header>
+<main class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-16 lg:py-24 pt-24">
+<section class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16 animate-fade-in" id="hero">
+<div class="flex-1 text-center lg:text-left relative">
+<span class="material-symbols-outlined text-primary text-3xl absolute -top-8 -left-4 opacity-50">brush</span>
+<h1 class="font-script text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-charcoal leading-tight">KB GLAMS &amp; NAILS</h1>
+<h2 class="mt-4 text-base sm:text-lg md:text-xl font-medium text-charcoal/80">Makeup Artist • Nail Technician • Beauty Stylist</h2>
+<p class="mt-6 text-sm sm:text-base text-charcoal/70 max-w-lg mx-auto lg:mx-0">Transform your look with professional beauty services. From stunning makeovers to flawless nails, we bring out your natural beauty with expert care and attention to detail.</p>
+<div class="mt-8 flex flex-wrap gap-4 justify-center lg:justify-start">
+<div class="flex items-center gap-2 bg-white/50 px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-primary text-sm">verified</span>
+<span class="text-xs font-medium text-charcoal">2+ Years Experience</span>
+</div>
+<div class="flex items-center gap-2 bg-white/50 px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-primary text-sm">schedule</span>
+<span class="text-xs font-medium text-charcoal">Same Day Booking</span>
+</div>
+<div class="flex items-center gap-2 bg-white/50 px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-primary text-sm">workspace_premium</span>
+<span class="text-xs font-medium text-charcoal">Premium Products</span>
+</div>
+</div>
+<a class="inline-flex mt-6 sm:mt-8 min-w-[120px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 sm:h-14 px-6 sm:px-8 bg-accent text-charcoal text-sm sm:text-base font-bold tracking-wide shadow-lg hover:shadow-xl transition-all transform hover:scale-105 touch-manipulation" href="#booking">
+<span class="truncate">BOOK ON WHATSAPP</span>
+</a>
+</div>
+<div class="flex-1 w-full max-w-md lg:max-w-none">
+<div class="aspect-square w-full bg-center bg-no-repeat bg-cover rounded-xl shadow-2xl" data-alt="Close-up of a model with flawless makeup and elegant nail art" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDNM6OWck3fyQw4sxPb_glE4tBVIujbCIUQftb1ICQANgOSn3RBc9jhRMiXXhWK_RRsoi4e9gytq1sf-CN45sTAb61XXjB7J2GGv5ety3qtOW_KUp-2bVclybTIdKQMybVwdYMoXsGUi-xMI0NG7U98gd18ws_mICimZ0e6ofAzI72olgLusK5BpDrQKGMtLEJ7EYR2DrQ5FcyL-qIXgY22Y4PifRDltleJYiY5onjfHJ8R_Gkm6WWcCAbgte-yUMW68KFV9EQYSsU");'></div>
+</div>
+</section>
+<section class="mt-16 sm:mt-24 lg:mt-32 scroll-animate" id="about">
+<div class="flex flex-col md:flex-row items-center gap-10 md:gap-16 relative">
+<div class="md:w-5/12 w-full">
+<div class="relative">
+<div class="aspect-[4/5] w-full bg-cover bg-center rounded-xl shadow-2xl" data-alt="Elegant beauty salon interior with soft lighting and modern chairs" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBuxRcpfQolb0QDDXt1wem4kEjbnwNpd0ht7BerrEYZqYKu6wmnCYqRXdf7bvhKT_qqBFA-5f-9gJKdCRDNVS-40OPAOQo_eQGSddwUm-VyXjK_RF4Qc_OVHsTpDowEKCCBq3_LrLvRE3yCyhmZjj7-Y8f4P_snqZOgBhD57YDbnAiOq_0RsO0nT0wNliwcxgt5gtZy9h-xgX0sconljdDShCMpigJl7UptLr-KrszWV4PJxHE4bDgxEVsRts7unPzc8uXzNj1MVyU');"></div>
+<span class="material-symbols-outlined text-primary text-4xl absolute -bottom-4 -right-4 opacity-30 rotate-12">spa</span>
+</div>
+</div>
+<div class="md:w-7/12 w-full text-center md:text-left">
+<h2 class="font-script text-3xl sm:text-4xl font-bold text-charcoal">About Us</h2>
+<div class="w-20 h-1 bg-accent mx-auto md:mx-0 mt-2 mb-6"></div>
+<p class="text-charcoal/90 text-lg leading-relaxed">
+                        At KB GLAMS &amp; NAILS, we believe beauty is an art form and a personal expression of confidence. Our mission is to provide an unparalleled luxury experience, where every detail is crafted to make you feel cherished and glamorous. Driven by a passion for perfection and a dedication to our craft, we offer a sanctuary of style in the heart of <strong>Sapele, Delta State</strong>. We are committed to using high-quality products and innovative techniques to create stunning, personalized looks that celebrate your unique beauty.
+                    </p>
+</div>
+</div>
+</section>
+<section class="mt-24 sm:mt-32 scroll-animate" id="services">
+<h2 class="font-script text-4xl font-bold text-charcoal text-center">Our Services</h2>
+<div class="w-20 h-1 bg-accent mx-auto mt-2 mb-10"></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+<div class="bg-white/50 dark:bg-background-dark/50 p-6 rounded-lg shadow-lg flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">star</span>
+<div><h3 class="font-bold text-lg">Makeover</h3></div>
+</div>
+<div class="bg-white/50 dark:bg-background-dark/50 p-6 rounded-lg shadow-lg flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">star</span>
+<div><h3 class="font-bold text-lg">Lashes</h3></div>
+</div>
+<div class="bg-white/50 dark:bg-background-dark/50 p-6 rounded-lg shadow-lg flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">star</span>
+<div><h3 class="font-bold text-lg">Gele Tying</h3></div>
+</div>
+<div class="bg-white/50 dark:bg-background-dark/50 p-6 rounded-lg shadow-lg flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">star</span>
+<div><h3 class="font-bold text-lg">Acrylic Nails</h3></div>
+</div>
+<div class="bg-white/50 dark:bg-background-dark/50 p-6 rounded-lg shadow-lg flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">star</span>
+<div><h3 class="font-bold text-lg">Gel Nails</h3></div>
+</div>
+<div class="bg-white/50 dark:bg-background-dark/50 p-6 rounded-lg shadow-lg flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">star</span>
+<div><h3 class="font-bold text-lg">Press-On Nails</h3></div>
+</div>
+<div class="bg-white/50 dark:bg-background-dark/50 p-6 rounded-lg shadow-lg flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">star</span>
+<div><h3 class="font-bold text-lg">Wig ventilation</h3></div>
+</div>
+<div class="bg-white/50 dark:bg-background-dark/50 p-6 rounded-lg shadow-lg flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">star</span>
+<div><h3 class="font-bold text-lg">Wig capping</h3></div>
+</div>
+<div class="bg-white/50 dark:bg-background-dark/50 p-6 rounded-lg shadow-lg flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">star</span>
+<div><h3 class="font-bold text-lg">Training (all services)</h3></div>
+</div>
+</div>
+</section>
+<section class="mt-24 sm:mt-32 scroll-animate" id="portfolio">
+<h2 class="font-script text-4xl font-bold text-charcoal text-center">Our Work</h2>
+<div class="w-20 h-1 bg-accent mx-auto mt-2 mb-10"></div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="aspect-square bg-cover bg-center rounded-lg shadow-lg" data-alt="Close-up of intricate nail art with gold flakes" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCtGrpkrA4sAkZb2-s6phrqg7rIWYtnLTC0XPJ7hUqVD2pZupf5gBkPOhMrx4RmuF_bflXJqaME8nUvcSGdzq0iij2ozoCur6GHetCQ6q3YUjdblHslAh-t12Y55FBr2XVXCG--vasTJCj-jP0NkoFkd08W2RL2zARUxGEg_gTMceR-HW8BpeQCIJE9C9z1162pCyKGc5w1Xi0jne9O3TTtcnQVRolp-hoXGcSUpj3BxzmL-V4uVjrZreKuiw1Et6x1g1k4-uJwR2M');"></div>
+<div class="aspect-square bg-cover bg-center rounded-lg shadow-lg" data-alt="Bridal makeup look with soft glam" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBuxRcpfQolb0QDDXt1wem4kEjbnwNpd0ht7BerrEYZqYKu6wmnCYqRXdf7bvhKT_qqBFA-5f-9gJKdCRDNVS-40OPAOQo_eQGSddwUm-VyXjK_RF4Qc_OVHsTpDowEKCCBq3_LrLvRE3yCyhmZjj7-Y8f4P_snqZOgBhD57YDbnAiOq_0RsO0nT0wNliwcxgt5gtZy9h-xgX0sconljdDShCMpigJl7UptLr-KrszWV4PJxHE4bDgxEVsRts7unPzc8uXzNj1MVyU');"></div>
+<div class="aspect-square bg-cover bg-center rounded-lg shadow-lg" data-alt="Vibrant acrylic nails with a glossy finish" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBOrYgn1WRicEdYmLw_SAhnMhPTInKRq3PALgDuGdCCKalnO7-xqJoxDYTjIE5KBKnlyu-KhlLJAjsUgavW2uxhJyzkEZs8ZZ5RR7FD4q8YzSxGCMtBe_jGxWN28SSH7Yd4v-gHlZI8JRikW67XAhm1RSsLTxWGfGirUHri3TT9-0NmWaN6urNWxisPDg01q393ZrR4VAXPNv28k7dTOzjhg2fJTcJrKMP0tXgN0ReJSbicyQcKn_cbVbMqEsF3_-jAbUljHBbUgTA');"></div>
+<div class="aspect-square bg-cover bg-center rounded-lg shadow-lg" data-alt="Dramatic eye makeup with long lashes" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDjqtvYnRT97s2nYsr6ftB9IypI2oPqfkUIwWlMhsHxiRET7k22TvwMFD6H7JAQw3TjHuWKpcQrWhqrLO3rD5mn55IougpQoKe-KmDE5ag_dpMRhKzVKnscOGTmVRKu2tyWvNMreeBCiYC9alqMtUdEfs_2gKhnEaV93sPVZOeIbPiPF5nwVkn7mEySOmWGCtt0IkQlsfZCkCiwqZxk8zr-YFBjRcz_tJhaVxfF4f1DLVhuab-r-eGP5DPB4oiGOpFpzkOxGdAGrGU');"></div>
+</div>
+</section>
+<section class="mt-24 sm:mt-32 scroll-animate" id="testimonials">
+<h2 class="font-script text-4xl font-bold text-charcoal text-center">What Our Clients Say</h2>
+<div class="w-20 h-1 bg-accent mx-auto mt-2 mb-12"></div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 relative">
+<span class="material-symbols-outlined text-primary/30 text-5xl absolute -top-8 left-1/4 -rotate-12">format_quote</span>
+<span class="material-symbols-outlined text-primary/30 text-5xl absolute -bottom-8 right-1/4 rotate-12">format_quote</span>
+<div class="bg-white/60 dark:bg-background-dark/60 p-8 rounded-xl shadow-lg flex flex-col items-center text-center">
+<div class="w-20 h-20 rounded-full bg-cover bg-center mb-4 border-4 border-white/80 shadow-md" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAddpejXMtw-X7pPqyTGcQWXwQgX_TDGAKoR6pCbc_aaxS9BXzjqY8HStkNU12uPRCG0eYv9JRbslUdLumxvMlUQJNrIrEHbwAqR3uCxBlqfFefhJ895vHKy5q-uRsStnXTjptE9-OU6zS2kJtz3WtQozfiInpp2U_YsZZkEa1VITgyUcJaML5bGHDQ3UKfx91RSxR89My9A9uRrnPkLydNV24-l5xfZQ5GTVsYI6IFjaFwjsIsXJYZKU4T2BmPM2dPOrOtejBVT4Q')"></div>
+<p class="text-charcoal/80 italic mb-4">"Absolutely in love with my nails! The attention to detail is incredible. KB GLAMS &amp; NAILS is my go-to for a reason. Highly recommend!"</p>
+<div class="w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent my-2"></div>
+<h4 class="font-bold text-charcoal mt-2">Jessica A.</h4>
+</div>
+<div class="bg-white/60 dark:bg-background-dark/60 p-8 rounded-xl shadow-lg flex flex-col items-center text-center">
+<div class="w-20 h-20 rounded-full bg-cover bg-center mb-4 border-4 border-white/80 shadow-md" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAddpejXMtw-X7pPqyTGcQWXwQgX_TDGAKoR6pCbc_aaxS9BXzjqY8HStkNU12uPRCG0eYv9JRbslUdLumxvMlUQJNrIrEHbwAqR3uCxBlqfFefhJ895vHKy5q-uRsStnXTjptE9-OU6zS2kJtz3WtQozfiInpp2U_YsZZkEa1VITgyUcJaML5bGHDQ3UKfx91RSxR89My9A9uRrnPkLydNV24-l5xfZQ5GTVsYI6IFjaFwjsIsXJYZKU4T2BmPM2dPOrOtejBVT4Q')"></div>
+<p class="text-charcoal/80 italic mb-4">"I came for a bridal makeover and was blown away. I felt so beautiful and confident on my big day. The best makeup artist in Delta State!"</p>
+<div class="w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent my-2"></div>
+<h4 class="font-bold text-charcoal mt-2">Chiamaka E.</h4>
+</div>
+<div class="bg-white/60 dark:bg-background-dark/60 p-8 rounded-xl shadow-lg flex flex-col items-center text-center md:col-span-2 lg:col-span-1">
+<div class="w-20 h-20 rounded-full bg-cover bg-center mb-4 border-4 border-white/80 shadow-md" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAddpejXMtw-X7pPqyTGcQWXwQgX_TDGAKoR6pCbc_aaxS9BXzjqY8HStkNU12uPRCG0eYv9JRbslUdLumxvMlUQJNrIrEHbwAqR3uCxBlqfFefhJ895vHKy5q-uRsStnXTjptE9-OU6zS2kJtz3WtQozfiInpp2U_YsZZkEa1VITgyUcJaML5bGHDQ3UKfx91RSxR89My9A9uRrnPkLydNV24-l5xfZQ5GTVsYI6IFjaFwjsIsXJYZKU4T2BmPM2dPOrOtejBVT4Q')"></div>
+<p class="text-charcoal/80 italic mb-4">"The training sessions are so detailed and hands-on. I've learned so much and my own skills have improved tremendously. Thank you!"</p>
+<div class="w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent my-2"></div>
+<h4 class="font-bold text-charcoal mt-2">Blessing O.</h4>
+</div>
+</div>
+</section>
+<section class="mt-24 sm:mt-32 max-w-2xl mx-auto scroll-animate" id="booking">
+<div class="bg-white/60 dark:bg-background-dark/60 p-8 sm:p-10 rounded-xl shadow-2xl">
+<h2 class="font-script text-4xl font-bold text-charcoal text-center">Book An Appointment</h2>
+<div class="w-20 h-1 bg-accent mx-auto mt-2 mb-8"></div>
+<form class="space-y-6" id="booking-form">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-charcoal" for="name">Name</label>
+<input class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary" id="name" required="" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-charcoal" for="whatsapp">WhatsApp Number</label>
+<input class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary" id="whatsapp" required="" type="tel"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-charcoal" for="service">Service</label>
+<select class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary" id="service" required="">
+<option>Makeover</option>
+<option>Lashes</option>
+<option>Gele Tying</option>
+<option>Acrylic Nails</option>
+<option>Gel Nails</option>
+<option>Press-On Nails</option>
+<option>Wig ventilation</option>
+<option>Wig capping</option>
+<option>Training</option>
+</select>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-charcoal" for="date">Preferred Date</label>
+<input class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary" id="date" required="" type="date"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-charcoal" for="time">Preferred Time</label>
+<input class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary" id="time" required="" type="time"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-charcoal" for="comments">Comments</label>
+<textarea class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary" id="comments" rows="3"></textarea>
+</div>
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-full shadow-lg text-base font-bold text-charcoal bg-primary hover:bg-orange-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-all" type="submit">
+ Send Booking on WhatsApp
+</button>
+</form>
+</div>
+</section>
+<section class="mt-24 sm:mt-32 relative scroll-animate" id="contact">
+<span class="material-symbols-outlined text-primary/20 text-6xl absolute -top-12 right-0 transform -rotate-12">mark_email_read</span>
+<span class="material-symbols-outlined text-primary/20 text-6xl absolute -bottom-12 left-0 transform rotate-12">contact_support</span>
+<div class="max-w-5xl mx-auto">
+<div class="text-center">
+<h2 class="font-script text-4xl font-bold text-charcoal">Contact Us</h2>
+<p class="text-charcoal/80 mt-2 mb-4">Have a question? Send us a message or find our details below.</p>
+<div class="w-20 h-1 bg-accent mx-auto mt-2 mb-8"></div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+<div class="bg-white/60 dark:bg-background-dark/60 p-8 sm:p-10 rounded-xl shadow-2xl w-full">
+<form action="#" class="space-y-6" method="POST" id="contact-form">
+<div>
+<label class="block text-sm font-medium text-charcoal" for="contact-name">Name</label>
+<input class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-primary focus:ring-primary" id="contact-name" name="name" required="" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-charcoal" for="contact-email">Email</label>
+<input class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-primary focus:ring-primary" id="contact-email" name="email" required="" type="email"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-charcoal" for="contact-subject">Subject</label>
+<input class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-primary focus:ring-primary" id="contact-subject" name="subject" required="" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-charcoal" for="contact-message">Message</label>
+<textarea class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-primary focus:ring-primary" id="contact-message" name="message" required="" rows="4"></textarea>
+</div>
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-full shadow-lg text-base font-bold text-charcoal bg-primary hover:bg-orange-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-all" type="submit">
+                  Submit
+                </button>
+</form>
+</div>
+<div class="bg-white/60 dark:bg-background-dark/60 p-8 sm:p-10 rounded-xl shadow-2xl h-full flex flex-col justify-center">
+<h3 class="font-script text-3xl font-bold text-charcoal">Get In Touch Directly</h3>
+<div class="w-16 h-1 bg-accent mt-2 mb-6"></div>
+<div class="space-y-5 text-charcoal/90">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">call</span>
+<div>
+<span class="font-semibold block">Phone</span>
+<span>07033973210 / 08147827872</span>
+</div>
+</div>
+<div class="w-full h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent my-2"></div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">location_on</span>
+<div>
+<span class="font-semibold block">Address</span>
+<span>Sapele, Delta State</span>
+</div>
+</div>
+<div class="w-full h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent my-2"></div>
+<div class="flex items-start gap-4">
+<svg aria-hidden="true" class="w-6 h-6 text-primary mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12.012 1.423c-2.454 0-2.88.01-3.888.056-1.008.046-1.692.188-2.28.42a3.896 3.896 0 00-1.42 1.082 3.896 3.896 0 00-1.082 1.42c-.232.588-.374 1.272-.42 2.28-.046 1.008-.056 1.434-.056 3.888s.01 2.88.056 3.888c.046 1.008.188 1.692.42 2.28a3.896 3.896 0 001.082 1.42 3.896 3.896 0 001.42 1.082c.588.232 1.272.374 2.28.42 1.008.046 1.434.056 3.888.056s2.88-.01 3.888-.056c1.008-.046 1.692-.188 2.28-.42a3.896 3.896 0 001.42-1.082 3.896 3.896 0 001.082-1.42c.232-.588.374-1.272.42-2.28.046-1.008.056-1.434.056-3.888s-.01-2.88-.056-3.888c-.046-1.008-.188-1.692-.42-2.28a3.896 3.896 0 00-1.082-1.42 3.896 3.896 0 00-1.42-1.082c-.588-.232-1.272-.374-2.28-.42-1.008-.046-1.434-.056-3.888-.056zm0 1.957c2.418 0 2.744.01 3.71.054.966.044 1.504.184 1.9.358.484.21.82.47 1.15.8.33.33.59.666.8 1.15.174.396.314.934.358 1.9.044.966.054 1.292.054 3.71s-.01 2.744-.054 3.71c-.044.966-.184 1.504-.358 1.9-.21.484-.47.82-.8 1.15-.33.33-.666.59-1.15.8-.396.174-.934.314-1.9.358-.966.044-1.292.054-3.71.054s-2.744-.01-3.71-.054c-.966-.044-1.504-.184-1.9-.358-.484-.21-.82-.47-1.15-.8-.33-.33-.59-.666-.8-1.15-.174-.396-.314-.934-.358-1.9-.044-.966-.054-1.292-.054-3.71s.01-2.744.054-3.71c.044.966.184-1.504.358-1.9.21.484.47.82.8-1.15.33-.33.666.59 1.15-.8.396-.174.934.314 1.9-.358.966-.044 1.292-.054 3.71-.054zm0 4.71a4.91 4.91 0 100 9.818 4.91 4.91 0 000-9.818zm0 1.957a2.952 2.952 0 110 5.904 2.952 2.952 0 010-5.904zm6.33-5.247a1.17 1.17 0 100 2.34 1.17 1.17 0 000-2.34z"></path></svg>
+<div>
+<span class="font-semibold block">Social Media</span>
+<span>@kbglamsandnails</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="mt-16 sm:mt-24 relative">
+<div class="bg-gradient-to-t from-[#FFC3A0]/50 to-transparent py-8 text-center relative">
+<span class="material-symbols-outlined text-primary text-3xl absolute bottom-4 left-1/4 opacity-30">content_cut</span>
+<span class="material-symbols-outlined text-primary text-3xl absolute top-4 right-1/4 opacity-30">face</span>
+<p class="font-script text-2xl text-charcoal">"Dripping in Styles…"</p>
+<p class="text-xs mt-4 text-charcoal/60">© 2025 KB GLAMS &amp; NAILS. All Rights Reserved.</p>
+</div>
+</footer>
+
+
+
+</div>
+<script>
+  // Mobile menu toggle
+  document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenu.classList.toggle('hidden');
+  });
+
+  // Close mobile menu when clicking on links or outside
+  document.querySelectorAll('#mobile-menu a').forEach(link => {
+    link.addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.add('hidden');
+    });
+  });
+
+  // Close mobile menu when clicking outside
+  document.addEventListener('click', function(event) {
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    if (!mobileMenu.contains(event.target) && !menuBtn.contains(event.target)) {
+      mobileMenu.classList.add('hidden');
+    }
+  });
+
+  // Booking form submission
+  document.getElementById('booking-form').addEventListener('submit', function(event) {
+    event.preventDefault();
+    const name = document.getElementById('name').value;
+    const whatsapp = document.getElementById('whatsapp').value;
+    const service = document.getElementById('service').value;
+    const date = document.getElementById('date').value;
+    const time = document.getElementById('time').value;
+    const comments = document.getElementById('comments').value;
+    let message = `Hello KB GLAMS & NAILS, I would like to book an appointment.\n\n`;
+    message += `Name: ${name}\n`;
+    message += `WhatsApp: ${whatsapp}\n`;
+    message += `Service: ${service}\n`;
+    message += `Preferred Date: ${date}\n`;
+    message += `Preferred Time: ${time}\n`;
+    if (comments) {
+      message += `Comments: ${comments}`;
+    }
+    const whatsappUrl = `https://wa.me/2348148416397?text=${encodeURIComponent(message)}`;
+    window.open(whatsappUrl, '_blank');
+  });
+
+  // Contact form submission
+  document.getElementById('contact-form').addEventListener('submit', function(event) {
+    event.preventDefault();
+    const formData = new FormData(this);
+
+    fetch('https://formspree.io/f/mvgvjjgl', {
+      method: 'POST',
+      body: formData,
+      headers: {
+        'Accept': 'application/json'
+      }
+    }).then(response => {
+      if (response.ok) {
+        showSuccessPopup();
+        document.getElementById('contact-form').reset();
+      } else {
+        alert('Failed to send message. Please try again.');
+      }
+    }).catch(() => {
+      alert('Failed to send message. Please try again.');
+    });
+  });
+
+  // Success popup
+  function showSuccessPopup() {
+    const popup = document.createElement('div');
+    popup.className = 'fixed inset-0 z-50 flex items-center justify-center bg-black/50';
+    popup.innerHTML = `
+      <div class="bg-white rounded-xl p-8 max-w-md mx-4 text-center shadow-2xl">
+        <span class="material-symbols-outlined text-green-500 text-5xl mb-4 block">check_circle</span>
+        <h3 class="font-script text-2xl font-bold text-charcoal mb-2">Message Sent!</h3>
+        <p class="text-charcoal/80 mb-6">Thank you for contacting us. We'll get back to you soon!</p>
+        <button onclick="this.parentElement.parentElement.remove()" class="bg-primary text-charcoal px-6 py-2 rounded-full font-bold hover:bg-orange-500 transition-colors">Close</button>
+      </div>
+    `;
+    document.body.appendChild(popup);
+  }
+
+  // Scroll animations
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.scroll-animate').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(40px)';
+    el.style.transition = 'opacity 0.8s ease-out, transform 0.8s ease-out';
+    observer.observe(el);
+  });
+</script>
+</body></html>
